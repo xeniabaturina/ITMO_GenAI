@@ -1,0 +1,19 @@
+# Core dependencies
+torch
+transformers
+soundfile
+kokoro
+numpy
+
+# Web scraping
+trafilatura     # Text extraction from HTML
+requests        # HTTP requests
+
+# JavaScript rendering
+playwright      # Browser automation - install with: playwright install chromium
+
+# Benchmarks
+scipy           # Linear regression analysis
+
+# Web interface
+streamlit       # Web UI framework

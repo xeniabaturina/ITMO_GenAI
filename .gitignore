@@ -1,0 +1,57 @@
+data/
+materials/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.wav
+*.mp3
+*.ogg
+data/audios/
+data/summarisations/
+data/longreads/*.txt
+!data/longreads/example_*.txt
+data/benchmark_results.json
+
+# Ruff cache
+.ruff_cache/
+
+# Model cache (if any)
+.cache/
+models/
+checkpoints/
+
